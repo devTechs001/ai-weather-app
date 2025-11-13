@@ -16,7 +16,7 @@ import Settings from './pages/Settings/Settings';
 import NotFound from './pages/NotFound/NotFound';
 import Offline from './pages/Offline/Offline';
 
-import './App.css';
+// Removed App.css import - using Tailwind CSS instead
 
 function App() {
   const isOffline = useOfflineStatus();
